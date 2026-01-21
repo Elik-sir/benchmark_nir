@@ -1,0 +1,7 @@
+neo4j
+neo4j_data
+benchmark_test
+bench_api
+.env
+plugins
+results

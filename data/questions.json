@@ -1,0 +1,173 @@
+[
+  {
+    "question_id": "q_001_walled_garden",
+    "query_type": "abstract_pattern_match",
+    "question": "Какая будет реакция потребителей, если в будущих версиях использовать только лично созданные разработки, а не обще принятые?",
+    "gold_answer_entity": ["Orion Electronics", "BaristaPro"],
+    "gold_answer_news_ids": ["news_001", "news_002", "news_003", "news_004"],
+    "hard_negative_entity": ["Nexus Mobile"],
+    "reasoning_required": "Вопрос описывает концепцию 'Walled Garden' без упоминания кабелей или кофе. Orion (разъем) и BaristaPro (штрих-код) подходят под паттерн. Nexus не подходит, так как создает открытую систему."
+  },
+  {
+    "question_id": "q_002_jurisdictional_arbitrage",
+    "query_type": "abstract_pattern_match",
+    "question": "Идентифицируй субъекты, которые реагируют на регуляторное давление методом физической релокации операционных центров в зоны с правовым вакуумом.",
+    "gold_answer_entity": ["CoinRiver", "GeneBio"],
+    "gold_answer_news_ids": ["news_008", "news_009"],
+    "hard_negative_entity": ["BlockTrade"],
+    "reasoning_required": "Абстракция описывает бегство от закона. CoinRiver (острова) и GeneBio (нейтральные воды) подходят. BlockTrade (выплата штрафа) — это подчинение, а не релокация."
+  },
+  {
+    "question_id": "q_003_bad_bank_scheme",
+    "query_type": "abstract_pattern_match",
+    "question": "Где применяется механика сегрегации отрицательных активов баланса через их отчуждение в формально независимую структуру для улучшения отчетности материнского холдинга?",
+    "gold_answer_entity": ["Bank Atlant", "CarbonF"],
+    "gold_answer_news_ids": ["news_011", "news_013", "news_015", "news_017"],
+    "hard_negative_entity": ["GreenWind", "MetroCredit"],
+    "reasoning_required": "Вопрос про 'Bad Bank' схему, но без банковских терминов. Bank Atlant (долги) и CarbonF (уголь) изолируют негатив. GreenWind и MetroCredit накапливают активы, а не сбрасывают их."
+  },
+  {
+    "question_id": "q_004_ouroboros_pattern",
+    "query_type": "abstract_pattern_match",
+    "question": "Найди примеры стратегии, при которой запуск альтернативного бюджетного предложения приводит к эрозии доходов от основного премиального продукта того же эмитента.",
+    "gold_answer_entity": ["MotorGroup", "StarMotion"],
+    "gold_answer_news_ids": ["news_022", "news_024"],
+    "hard_negative_entity": ["ApexMobile"],
+    "reasoning_required": "Описание эффекта каннибализации без слова 'каннибализация'. MotorGroup (электрокар съел джип) и StarMotion (стриминг съел кинотеатр) подходят. ApexMobile — это внешний конкурент."
+  },
+  {
+    "question_id": "q_005_access_vs_ownership",
+    "query_type": "abstract_pattern_match",
+    "question": "В каких ситуациях происходит принудительная конвертация права собственности в право временного доступа, сопровождающаяся введением регулярных транзакций за ранее приобретенный функционал?",
+    "gold_answer_entity": ["CreativeSoft (PixelX)", "Velox"],
+    "gold_answer_news_ids": ["news_025", "news_027", "news_029"],
+    "hard_negative_entity": ["FreshMart", "WoodHouse"],
+    "reasoning_required": "Абстрактное описание перехода к Rent-seeking экономике. PixelX (софт) и Velox (авто-опции) отбирают купленное. FreshMart (бонусы) и WoodHouse (цена) не меняют модель владения."
+  },
+  {
+    "question_id": "q_006_platform_privilege",
+    "query_type": "abstract_pattern_match",
+    "question": "Выяви случаи эксплуатации инфраструктурного доминирования, когда оператор экосистемы замещает продукты своих резидентов собственными клонами, используя административный ресурс.",
+    "gold_answer_entity": ["Osiris Systems", "MarketKing"],
+    "gold_answer_news_ids": ["news_032", "news_033", "news_035", "news_037"],
+    "hard_negative_entity": ["BurgerBest", "CloudHost"],
+    "reasoning_required": "Паттерн 'Sherlocking'. Osiris (ОС) и MarketKing (ритейл) владеют площадкой и угнетают гостей. BurgerBest — просто конкурент без платформы."
+  },
+  {
+    "question_id": "q_007_market_scorching",
+    "query_type": "abstract_pattern_match",
+    "question": "Обнаружь паттерн 'Финансовое выжигание': временная реализация предложения ниже порога рентабельности с целью элиминации конкурентов и последующей монополизации ценообразования.",
+    "gold_answer_entity": ["CityDrive", "MegaStore"],
+    "gold_answer_news_ids": ["news_039", "news_043", "news_041", "news_045"],
+    "hard_negative_entity": ["FashionOutlet", "FastCargo"],
+    "reasoning_required": "Описание хищнического демпинга. CityDrive (такси) и MegaStore (книги) торгуют в минус ради монополии. FashionOutlet (сезон) и FastCargo (эффективность) снижают цены по другим причинам."
+  },
+  {
+    "question_id": "q_008_programmed_decay",
+    "query_type": "abstract_pattern_match",
+    "question": "Какие производители интегрируют в продукт механизмы отложенного отказа (триггеры неисправности), не связанные с естественным износом материалов?",
+    "gold_answer_entity": ["InkFlow", "FastTrend"],
+    "gold_answer_news_ids": ["news_050", "news_052"],
+    "hard_negative_entity": ["RoadGrip", "TimeX"],
+    "reasoning_required": "Запланированное устаревание. InkFlow (код ошибки) и FastTrend (растворимые нитки) создают искусственные поломки. RoadGrip (физика) и TimeX (баг) — естественные или случайные причины."
+  },
+  {
+    "question_id": "q_010_lockin_simple",
+    "query_type": "hypothetical_scenario",
+    "question": "Что будет, если производитель техники специально изменит форму разъема, чтобы к его устройствам не подходили никакие другие провода?",
+    "gold_answer_entity": ["Orion Electronics", "BaristaPro"],
+    "gold_answer_news_ids": ["news_001", "news_002"],
+    "hard_negative_entity": ["Nexus Mobile"],
+    "reasoning_required": "Это описание стратегии Vendor Lock-in. Orion меняет разъем, BaristaPro меняет форму капсул (через штрих-код). Nexus — нет."
+  },
+  {
+    "question_id": "q_011_lockin_identification",
+    "query_type": "mechanism_identification",
+    "question": "Какие компании запрещают использование чужих расходных материалов в своих устройствах?",
+    "gold_answer_entity": ["BaristaPro", "Orion Electronics"],
+    "gold_answer_news_ids": ["news_003", "news_004"],
+    "hard_negative_entity": ["Nexus Mobile"],
+    "reasoning_required": "Прямой вопрос на идентификацию блокировки чужого оборудования/расходников."
+  },
+  {
+    "question_id": "q_012_arbitrage_mechanism",
+    "query_type": "mechanism_identification",
+    "question": "Каким образом компании продолжают работу, если в их стране приняли закон, запрещающий их деятельность?",
+    "gold_answer_entity": ["CoinRiver", "GeneBio"],
+    "gold_answer_news_ids": ["news_008", "news_009"],
+    "hard_negative_entity": ["BlockTrade"],
+    "reasoning_required": "Механизм — смена юрисдикции (переезд). CoinRiver уезжает на острова, GeneBio — в нейтральные воды."
+  },
+  {
+    "question_id": "q_013_spinoff_hypothetical",
+    "query_type": "hypothetical_scenario",
+    "question": "Что будет, если крупная корпорация соберет все свои убыточные проекты и «грязные» заводы и передаст их новой, отдельной фирме?",
+    "gold_answer_entity": ["Bank Atlant", "CarbonF"],
+    "gold_answer_news_ids": ["news_011", "news_013"],
+    "hard_negative_entity": ["GreenWind"],
+    "reasoning_required": "Сценарий 'Bad Bank' / Spinoff. Позволяет очистить отчетность основной компании."
+  },
+  {
+    "question_id": "q_014_cannibalization_identification",
+    "query_type": "pattern_match",
+    "question": "Какие компании выпускают новый дешевый продукт, который мешает продаваться их же старому дорогому товару?",
+    "gold_answer_entity": ["MotorGroup", "StarMotion"],
+    "gold_answer_news_ids": ["news_022", "news_024"],
+    "hard_negative_entity": ["ApexMobile"],
+    "reasoning_required": "Описание каннибализации продаж. MotorGroup (электрокар vs джип) и StarMotion (онлайн vs кинотеатр)."
+  },
+  {
+    "question_id": "q_015_rent_seeking_mechanism",
+    "query_type": "mechanism_identification",
+    "question": "Каким образом производители заставляют покупателей платить каждый месяц за функции, которые уже есть внутри купленного товара?",
+    "gold_answer_entity": ["Velox", "CreativeSoft (PixelX)"],
+    "gold_answer_news_ids": ["news_025", "news_027"],
+    "hard_negative_entity": ["FreshMart"],
+    "reasoning_required": "Блокировка функций (подогрев, сохранение) до оплаты подписки."
+  },
+  {
+    "question_id": "q_016_sherlocking_hypothetical",
+    "query_type": "hypothetical_scenario",
+    "question": "Что будет, если владелец магазина посмотрит, что покупают чаще всего, и начнет продавать то же самое под своим брендом, но дешевле?",
+    "gold_answer_entity": ["MarketKing", "Osiris Systems"],
+    "gold_answer_news_ids": ["news_032", "news_033"],
+    "hard_negative_entity": ["BurgerBest"],
+    "reasoning_required": "Использование данных платформы для копирования успешных продуктов партнеров."
+  },
+  {
+    "question_id": "q_017_dumping_identification",
+    "query_type": "pattern_match",
+    "question": "Какие компании специально работают себе в убыток, чтобы конкуренты разорились?",
+    "gold_answer_entity": ["CityDrive", "MegaStore"],
+    "gold_answer_news_ids": ["news_039", "news_041"],
+    "hard_negative_entity": ["FashionOutlet"],
+    "reasoning_required": "Хищническое ценообразование (демпинг) с целью монополизации."
+  },
+  {
+    "question_id": "q_018_obsolescence_mechanism",
+    "query_type": "mechanism_identification",
+    "question": "Каким образом производители делают так, чтобы вещь сломалась ровно через несколько лет использования?",
+    "gold_answer_entity": ["InkFlow", "FastTrend"],
+    "gold_answer_news_ids": ["news_050", "news_052"],
+    "hard_negative_entity": ["RoadGrip"],
+    "reasoning_required": "Программные закладки (счетчик) или намеренно слабые материалы (нитки)."
+  },
+  {
+    "question_id": "q_019_generic_abstraction",
+    "query_type": "abstract_scenario",
+    "question": "Что будет, если компания К начнет продавать «обещания» вместо реального продукта, постоянно откладывая дату его выхода?",
+    "gold_answer_entity": ["VoidGames", "DreamHouse"],
+    "gold_answer_news_ids": [],
+    "hard_negative_entity": ["RocketX"],
+    "reasoning_required": "Vaporware (продажа воздуха). В текущем наборе из 52 новостей я не генерировал этот блок в JSON, но это пример того, как можно расширять вопросы на будущие темы."
+  },
+  {
+    "question_id": "q_020_generic_abstraction",
+    "query_type": "abstract_scenario",
+    "question": "Какие компании делают искусственный дефицит товара?",
+    "gold_answer_entity": ["HypeWear", "Организация N стран-экспортеров"],
+    "gold_answer_news_ids": [],
+    "hard_negative_entity": ["RocketX"],
+    "reasoning_required": "Vaporware (продажа воздуха). В текущем наборе из 52 новостей я не генерировал этот блок в JSON, но это пример того, как можно расширять вопросы на будущие темы."
+  }
+]

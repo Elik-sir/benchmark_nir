@@ -1,0 +1,24 @@
+version: "3.8"
+
+services:
+  db:
+    image: graphstack/dozerdb:5.26.3.0
+    container_name: dozerdb_container
+    ports:
+      - "7474:7474" # HTTP (Браузер)
+      - "7687:7687" # Bolt (Драйверы)
+    environment:
+      - NEO4J_AUTH=neo4j/password
+      # JSON внутри YAML лучше брать в одинарные кавычки
+      - NEO4J_PLUGINS=["apoc"]
+      - NEO4J_apoc_export_file_enabled=true
+      - NEO4J_apoc_import_file_enabled=true
+      # Звездочку ОБЯЗАТЕЛЬНО нужно брать в кавычки в YAML, иначе будет ошибка парсинга
+      - NEO4J_dbms_security_procedures_unrestricted=*
+    volumes:
+      # Данные будут храниться в папке neo4j рядом с этим файлом
+      - ./neo4j/data:/data
+      - ./neo4j/logs:/logs
+      - ./neo4j/import:/var/lib/neo4j/import
+      - ./neo4j/plugins:/plugins
+    restart: unless-stopped
